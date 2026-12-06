@@ -1,0 +1,19 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local IDE and design files
+/.aistudio/
+/public/assets/aistudio/
+/design/
+
+# Local tooling and deployment output
+.vite/
+.vercel/
+.netlify/
+.turbo/
